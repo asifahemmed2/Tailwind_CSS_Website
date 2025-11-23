@@ -8,6 +8,13 @@ advanced UI patterns and animations.
 
 ------------------------------------------------------------------------
 
+## 🔗 Live Demo
+
+Check out the live version of the project here:  
+👉 **https://tailwind-responsive-webiste.netlify.app/**
+
+
+
 ## 🚀 Tech Stack
 
 -   **React 19**
